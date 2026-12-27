@@ -5,7 +5,7 @@ in the visitor's own words, with the reasons behind a screen, not just the pictu
 
 It is built with [AI Connect](https://github.com/tensorpass/aiconnect), TensorPass's open source SDK.
 
-**Live:** _the deployment link goes here_
+**Live:** https://ask-my-work-site.mustafaalramadyua07.workers.dev/
 
 ## Why this exists
 
@@ -22,6 +22,10 @@ The point of the page is the visitor's question, so the page should not pay per 
 rate-limit anyone. AI Connect runs each answer on the AI account the visitor already pays for, through AI Wallet.
 This site holds no key, no server and no database: the case studies are a file in the bundle, and the tools run in
 the page.
+
+## How to try it
+
+The assistant answers on the visitor's own AI account, so open the page in a browser with [AI Wallet](https://tensorpass.app) added and an AI account connected in it, or sign in with OpenRouter from the card in the chat. Without either, the rest of the page reads normally and the chat shows the connect card.
 
 ## Run it
 
