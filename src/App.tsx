@@ -35,14 +35,14 @@ function Header({ onAsk }: { onAsk: () => void }) {
 function Hero({ onAsk }: { onAsk: () => void }) {
   return (
     <section className="hero" id="top">
-      <p className="eyebrow">Alexandria, Egypt · Working remote and in the Gulf</p>
+      <p className="eyebrow">{BIO.place} · Open to remote roles and to the Gulf</p>
       <h1>
         I design products people actually finish using.
       </h1>
       <p className="lede">
-        Ten products since 2020: a clinic system a receptionist runs all day, a citizen app for a member of
-        parliament, a neighbourhood app, brand sites. I design the interface and the system behind it, then build
-        the front end, so nothing is lost in the handover.
+        Product design since 2020: a clinic system, a citizen app for a member of parliament's office, a
+        neighbourhood app, brand sites. I design the interface and the system behind it, then build the front end,
+        so nothing is lost in the handover.
       </p>
       <div className="hero-actions">
         <button type="button" className="button primary" onClick={onAsk}>Ask about the work</button>
@@ -60,7 +60,7 @@ function Work() {
     <section className="work" id="work">
       <div className="section-head">
         <h2>Selected work</h2>
-        <p>Four of the products I designed and shipped. Ask the assistant about any of them.</p>
+        <p>Four projects I designed and built. Ask the assistant about any of them.</p>
       </div>
       <div className="cards">
         {PROJECTS.map((project, index) => (
